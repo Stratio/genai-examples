@@ -4,7 +4,7 @@ This repository is intended for developers who want to create GenAI chains using
 
 | Git branch                                                              | GenAI Core version | 
 |-------------------------------------------------------------------------|--------------------|
-| main                                                                    | 0.9.0              |
+| main                                                                    | 0.9.1              |
 | [branch-0.8](https://github.com/Stratio/genai-examples/tree/branch-0.8) | 0.8.2              |
 | [branch-0.7](https://github.com/Stratio/genai-examples/tree/branch-0.7) | 0.7.2              |
 | [branch-0.6](https://github.com/Stratio/genai-examples/tree/branch-0.6) | 0.6.1              |

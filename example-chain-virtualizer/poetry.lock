@@ -1170,14 +1170,14 @@ tasks = ["pydocket (>=0.20.0)"]
 
 [[package]]
 name = "genai-core"
-version = "0.9.0"
+version = "0.9.1"
 description = ""
 optional = false
 python-versions = ">=3.11,<4.0"
 groups = ["main"]
 files = [
-    {file = "genai_core-0.9.0-py3-none-any.whl", hash = "sha256:f25a9b12a4d7db3f6168ef83b576925a0131d29086d4325c8f7c51a37dcf345d"},
-    {file = "genai_core-0.9.0.tar.gz", hash = "sha256:f2edfbdaf0bf1168b15465e4809e33a8827f37c8d8835de7ea6a7ad16243f336"},
+    {file = "genai_core-0.9.1-py3-none-any.whl", hash = "sha256:2ed6613a16b22635f8989b5ebd8ae72c20eb54e4834bdfd3af22508b8201ad19"},
+    {file = "genai_core-0.9.1.tar.gz", hash = "sha256:511f27bb7abb3d684eebc96ceb8907040c456deb72dbe218a0ccb111efd1bc85"},
 ]
 
 [package.dependencies]
@@ -5299,4 +5299,4 @@ cffi = ["cffi (>=1.17,<2.0) ; platform_python_implementation != \"PyPy\" and pyt
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14"
-content-hash = "d05ea6edede30291c956c58765b542d829c8b75cf9bf1558ce629371200f9bf0"
+content-hash = "45e25e34ada07c8be2a208a46a6954c4c9d37f03b9d0f394b727bfb8ce3d6347"

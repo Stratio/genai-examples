@@ -6,7 +6,7 @@ authors = []
 
 [tool.poetry.dependencies]
 python = "^3.14"
-genai-core = "0.9.0"
+genai-core = "0.9.1"
 # already included in genai-core but we set a fixed version
 langchain = "1.4.7"
 langgraph = "1.2.18"
